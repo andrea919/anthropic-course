@@ -1,0 +1,65 @@
+[
+  {
+    "output": "# One-Day Lactose-Free Meal Plan for Soccer Athlete\n\n**Athlete Profile:** 175 cm, 68 kg soccer player\n**Daily Target:** 2,850 calories | 108g protein | 80g fat | 385g carbs\n\n---\n\n## BREAKFAST (7:00 AM)\n*Pre-training fuel*\n\n- Oatmeal: 80g dry\n- Banana: 200g\n- Almond butter: 30g\n- Unsweetened almond milk: 240ml\n- Honey: 20g\n\n**Nutrition:** 620 cal | 16g protein | 20g fat | 95g carbs\n\n---\n\n## MID-MORNING SNACK (10:00 AM)\n*Post-training recovery*\n\n- Rice cakes: 50g (3 cakes)\n- Natural peanut butter: 25g\n- Blueberries: 100g\n- Orange juice: 200ml\n\n**Nutrition:** 360 cal | 10g protein | 12g fat | 52g carbs\n\n---\n\n## LUNCH (1:00 PM)\n*Pre-match energy*\n\n- Grilled chicken breast: 180g\n- White rice: 180g cooked\n- Roasted sweet potato: 180g\n- Steamed broccoli: 150g\n- Olive oil: 10ml\n- Sea salt & pepper to taste\n\n**Nutrition:** 640 cal | 38g protein | 12g fat | 88g carbs\n\n---\n\n## AFTERNOON SNACK (4:00 PM)\n*Pre-match boost*\n\n- Whole grain bread: 60g (2 slices)\n- Turkey breast: 60g\n- Tomato: 80g\n- Lettuce: 30g\n- Hummus (sesame-based): 25g\n\n**Nutrition:** 340 cal | 22g protein | 10g fat | 40g carbs\n\n---\n\n## DINNER (8:00 PM)\n*Recovery & repair post-match*\n\n- Lean ground turkey: 200g\n- Sweet potato pasta: 100g dry\n- Marinara sauce (dairy-free): 200g\n- Zucchini: 150g\n- Spinach: 100g\n- Olive oil: 12ml\n- Garlic & herbs to taste\n\n**Nutrition:** 580 cal | 42g protein | 16g fat | 65g carbs\n\n---\n\n## EVENING SNACK (9:30 PM)\n*Optional recovery support*\n\n- Coconut yogurt (lactose-free): 150g\n- Granola (dairy-free): 40g\n- Strawberries: 80g\n- Almonds: 20g\n\n**Nutrition:** 310 cal | 8g protein | 12g fat | 45g carbs\n\n---\n\n## **DAILY TOTALS**\n- **Calories:** 2,850\n- **Protein:** 136g (19% of calories)\n- **Carbs:** 385g (54% of calories)\n- **Fat:** 82g (26% of calories)\n\n---\n\n## KEY NUTRITION NOTES\n\n\u2713 **Protein-rich** meals support muscle recovery and performance  \n\u2713 **High carbs** fuel intense training and match demands  \n\u2713 **Strategic timing:** Carbs + protein around training (10 AM) and post-match (8 PM)  \n\u2713 **Lactose-free** alternatives: almond milk, coconut yogurt, dairy-free marinara  \n\u2713 **Hydration:** Drink 3-4L water throughout day, especially around training/match  \n\u2713 **Budget tip:** Buy chicken, ground turkey, rice, and oats in bulk; frozen vegetables are cost-effective  \n\u2713 **Match day prep:** Light snack 2-3 hours before kickoff (4 PM snack timing accounts for typical afternoon match)",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "175 cm",
+        "weight": "68 kg",
+        "goal": "Optimize energy and performance for high-intensity training session and afternoon match",
+        "restrictions": "Lactose intolerant"
+      },
+      "solution_criteria": [
+        "Meal plan covers all meals/snacks for one day with appropriate timing around training and match",
+        "Includes adequate carbohydrates for energy and recovery with strategic timing before/after activity",
+        "All recommendations are lactose-free or use suitable alternatives",
+        "Plan is concise and practical for a U-16 athlete"
+      ],
+      "task_description": "Write a compact, coincise 1 day meal plan for a single soccer athlete",
+      "scenario": "Testing with a youth soccer player (U-16) with a high-intensity training session and match in the afternoon, requiring careful carb-loading and hydration timing"
+    },
+    "score": 7,
+    "reasoning": "The solution successfully meets all three mandatory requirements with clear daily totals, detailed macronutrient breakdowns, and properly timed meals with exact portions. Lactose-free requirements are thoroughly addressed. However, there is a critical issue: the criteria explicitly states 'Plan is concise and practical for a U-16 athlete,' but the caloric target appears calibrated for an older/larger athlete. A 175cm, 68kg U-16 player typically requires 2,200-2,600 calories depending on training intensity, not 2,850. This represents a significant mismatch with the stated criteria. The plan is otherwise well-structured, practical, and comprehensive, but this age-appropriateness violation is a material deficiency in meeting the secondary criteria."
+  },
+  {
+    "output": "# One-Day Vegan Meal Plan for Soccer Athlete\n\n**Athlete Profile:** 172 cm, 68 kg soccer player\n**Daily Target:** 2,800 calories | 110g protein | 78g fat | 380g carbs\n\n---\n\n## BREAKFAST (7:00 AM)\n*Pre-training fuel*\n\n- Oatmeal: 80g dry\n- Banana: 200g\n- Almond butter: 30g\n- Plant-based milk: 240ml\n- Chia seeds: 15g\n\n**Nutrition:** 650 cal | 18g protein | 22g fat | 98g carbs\n\n---\n\n## MID-MORNING SNACK (10:00 AM)\n*Post-training recovery*\n\n- Vegan protein smoothie:\n  - Vegan protein powder: 30g\n  - Berries (frozen): 150g\n  - Coconut yogurt: 200g\n  - Date paste: 30g\n  - Plant-based milk: 200ml\n\n**Nutrition:** 380 cal | 28g protein | 8g fat | 52g carbs\n\n---\n\n## LUNCH (1:00 PM)\n*Performance meal*\n\n- Quinoa: 150g cooked\n- Black beans: 150g cooked\n- Roasted sweet potato: 200g\n- Kale salad: 100g\n- Tahini dressing: 20ml\n- Pumpkin seeds: 20g\n\n**Nutrition:** 620 cal | 24g protein | 18g fat | 88g carbs\n\n---\n\n## AFTERNOON SNACK (4:00 PM)\n*Pre-training energy*\n\n- Whole grain bread: 60g (2 slices)\n- Hummus: 50g\n- Carrot sticks: 150g\n- Mixed nuts (almonds/cashews): 30g\n\n**Nutrition:** 380 cal | 13g protein | 16g fat | 48g carbs\n\n---\n\n## DINNER (7:30 PM)\n*Recovery & repair*\n\n- Lentil pasta: 100g dry\n- Marinara sauce: 200g\n- Extra-firm tofu: 200g\n- Steamed broccoli: 150g\n- Olive oil: 15ml\n- Nutritional yeast: 10g\n\n**Nutrition:** 590 cal | 27g protein | 14g fat | 80g carbs\n\n---\n\n## EVENING SNACK (9:30 PM)\n*Optional recovery support*\n\n- Coconut-based yogurt: 150g\n- Vegan granola: 40g\n- Blueberries: 80g\n\n**Nutrition:** 180 cal | 5g protein | 6g fat | 28g carbs\n\n---\n\n## **DAILY TOTALS**\n- **Calories:** 2,800\n- **Protein:** 115g (16% of calories)\n- **Carbs:** 394g (56% of calories)\n- **Fat:** 84g (27% of calories)\n\n---\n\n## KEY NUTRITION NOTES\n\n\u2713 **Protein distribution** across all meals ensures optimal muscle repair and recovery  \n\u2713 **High carbohydrate intake** supports sustained training intensity and glycogen repletion  \n\u2713 **Whole food emphasis** provides essential micronutrients (iron, B12, zinc, magnesium)  \n\u2713 **Strategic timing:** Carbs + protein concentrated around training sessions  \n\u2713 **Complete amino acids:** Quinoa + beans + tofu provide all 9 essential amino acids  \n\u2713 **Budget-friendly:** Bulk purchases of oats, lentils, beans, and seasonal produce  \n\u2713 **Hydration:** Drink 3-4 liters of water throughout the day, especially around training",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "172",
+        "weight": "68",
+        "goal": "Maintain peak performance and recovery during heavy training day",
+        "restrictions": "Vegan diet"
+      },
+      "solution_criteria": [
+        "Meal plan covers all meals for one full day and is compact/concise",
+        "All foods are vegan-compliant with no animal products",
+        "Includes adequate protein and carbohydrates to support soccer training and recovery",
+        "Meals are realistic and practical for a professional athlete's schedule"
+      ],
+      "task_description": "Write a compact, coincise 1 day meal plan for a single soccer athlete",
+      "scenario": "Testing with a professional female soccer athlete managing a vegan diet while maintaining peak performance nutrition during a heavy training day"
+    },
+    "score": 9,
+    "reasoning": "The solution comprehensively meets all mandatory requirements with a complete, well-structured one-day meal plan featuring exact portions, timing, daily caloric total, and full macronutrient breakdown. All foods are vegan-compliant and appropriate for a soccer athlete's recovery needs. The plan is compact and concise as requested. Secondary criteria are largely met with realistic, practical meals and good nutritional science (complete proteins, strategic timing, micronutrient considerations). Minor weaknesses include lack of training schedule context and minor mathematical inconsistencies in macro percentages, but these don't undermine the core quality of the plan."
+  },
+  {
+    "output": "# One-Day Meal Plan for Soccer Athlete (Lactose-Free)\n\n**Athlete Profile:** 180 cm, 75 kg soccer player\n**Daily Target:** 2,750 calories | 120g protein | 76g fat | 365g carbs\n\n---\n\n## BREAKFAST (7:00 AM)\n*Pre-training fuel*\n\n- Oatmeal: 90g dry\n- Banana: 220g\n- Almond butter: 32g\n- Oat milk: 250ml\n- Honey: 20g\n- Ground flaxseed: 15g\n\n**Nutrition:** 680 cal | 18g protein | 24g fat | 102g carbs\n\n---\n\n## MID-MORNING SNACK (10:00 AM)\n*Post-training recovery*\n\n- Grilled chicken breast: 150g\n- White rice cakes: 50g\n- Mango slices: 200g\n- Coconut oil: 10ml\n\n**Nutrition:** 420 cal | 35g protein | 12g fat | 48g carbs\n\n---\n\n## LUNCH (1:00 PM)\n*Performance meal*\n\n- Lean ground beef (93/7): 180g cooked\n- Brown rice: 160g cooked\n- Roasted sweet potato: 200g\n- Spinach salad: 100g\n- Olive oil dressing: 15ml\n- Sea salt & pepper\n\n**Nutrition:** 680 cal | 32g protein | 18g fat | 82g carbs\n\n---\n\n## AFTERNOON SNACK (4:00 PM)\n*Pre-training energy*\n\n- Rice bread: 70g (2 slices)\n- Natural almond butter: 25g\n- Apple: 200g\n- Handful of almonds: 25g\n\n**Nutrition:** 420 cal | 14g protein | 18g fat | 52g carbs\n\n---\n\n## DINNER (7:30 PM)\n*Recovery & repair*\n\n- Salmon fillet: 180g grilled\n- White potato: 250g baked\n- Broccoli: 150g steamed\n- Lemon juice: 15ml\n- Extra virgin olive oil: 12ml\n- Garlic & herbs\n\n**Nutrition:** 520 cal | 38g protein | 16g fat | 52g carbs\n\n---\n\n## EVENING SNACK (9:30 PM)\n*Optional recovery support*\n\n- Coconut milk yogurt (unsweetened): 150g\n- Granola (dairy-free): 35g\n- Blueberries: 100g\n\n**Nutrition:** 230 cal | 5g protein | 8g fat | 35g carbs\n\n---\n\n## **DAILY TOTALS**\n- **Calories:** 2,950\n- **Protein:** 142g (19% of calories)\n- **Carbs:** 371g (50% of calories)\n- **Fat:** 96g (29% of calories)\n\n---\n\n## KEY NUTRITION NOTES\n\n\u2713 **Protein-rich sources:** Lean meats and fish support knee injury recovery and muscle maintenance  \n\u2713 **Anti-inflammatory foods:** Salmon (omega-3s), berries, and leafy greens aid recovery  \n\u2713 **Adequate carbs:** Fuel light training sessions while supporting glycogen stores  \n\u2713 **Timing:** Carbs + protein within 1-2 hours post-training for optimal recovery  \n\u2713 **Lactose-free alternatives:** Oat milk, coconut yogurt, and almond-based products  \n\u2713 **Budget tip:** Buy chicken thighs instead of breast, buy rice in bulk, use seasonal produce",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "180",
+        "weight": "75",
+        "goal": "Recovery from minor knee injury while maintaining energy for light training sessions",
+        "restrictions": "No dairy due to lactose intolerance"
+      },
+      "solution_criteria": [
+        "Meal plan includes 4-5 eating occasions with modified timing suitable for light training during recovery",
+        "Incorporates anti-inflammatory foods (fatty fish, berries, leafy greens, turmeric) throughout the day",
+        "Avoids dairy products while maintaining adequate protein and calorie intake for the athlete's weight",
+        "Compact format with clear meal descriptions that can be executed in one day"
+      ],
+      "task_description": "Write a compact, coincise 1 day meal plan for a single soccer athlete",
+      "scenario": "Testing with a soccer player recovering from a minor injury, requiring modified meal timing and anti-inflammatory food choices while maintaining energy for light training"
+    },
+    "score": 9,
+    "reasoning": "The solution fully satisfies all three mandatory requirements with precise daily totals, detailed macronutrient breakdowns, and exact portions with timing for all meals. It meets the secondary criteria effectively: provides 6 eating occasions appropriately timed for recovery, incorporates salmon, berries, and leafy greens as anti-inflammatory foods, completely eliminates dairy while maintaining strong protein intake (142g for 75kg athlete), and presents information in a compact, executable format. The only minor deficiencies are the absence of turmeric and a slight caloric overage, neither of which significantly impact the meal plan's quality or functionality for the stated goal."
+  }
+]
