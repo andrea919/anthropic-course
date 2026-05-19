@@ -1,50 +1,49 @@
 [
   {
     "prompt_inputs": {
-      "height": "175 cm",
-      "weight": "68 kg",
-      "goal": "Optimize energy and performance for high-intensity training session and afternoon match",
-      "restrictions": "Lactose intolerant"
-    },
-    "solution_criteria": [
-      "Meal plan covers all meals/snacks for one day with appropriate timing around training and match",
-      "Includes adequate carbohydrates for energy and recovery with strategic timing before/after activity",
-      "All recommendations are lactose-free or use suitable alternatives",
-      "Plan is concise and practical for a U-16 athlete"
-    ],
-    "task_description": "Write a compact, coincise 1 day meal plan for a single soccer athlete",
-    "scenario": "Testing with a youth soccer player (U-16) with a high-intensity training session and match in the afternoon, requiring careful carb-loading and hydration timing"
-  },
-  {
-    "prompt_inputs": {
-      "height": "172",
+      "height": "175",
       "weight": "68",
-      "goal": "Maintain peak performance and recovery during heavy training day",
-      "restrictions": "Vegan diet"
+      "goal": "Optimize energy and recovery for U-16 soccer athlete with 10 AM match",
+      "restrictions": "Vegetarian/plant-based meals only"
     },
     "solution_criteria": [
-      "Meal plan covers all meals for one full day and is compact/concise",
-      "All foods are vegan-compliant with no animal products",
-      "Includes adequate protein and carbohydrates to support soccer training and recovery",
-      "Meals are realistic and practical for a professional athlete's schedule"
+      "Meal plan is compact and covers one full day with appropriate pre-match fueling (breakfast/pre-game snack before 10 AM match) and post-match recovery meal",
+      "All meals and snacks are vegetarian/plant-based with adequate protein and carbohydrates for youth athlete performance",
+      "Meal timing and composition support soccer performance for a 68kg U-16 athlete"
     ],
     "task_description": "Write a compact, coincise 1 day meal plan for a single soccer athlete",
-    "scenario": "Testing with a professional female soccer athlete managing a vegan diet while maintaining peak performance nutrition during a heavy training day"
+    "scenario": "Testing with a youth soccer athlete (U-16) with a preference for vegetarian/plant-based meals and a morning match at 10 AM, requiring pre-match fueling and post-match recovery emphasis"
   },
   {
     "prompt_inputs": {
-      "height": "180",
-      "weight": "75",
-      "goal": "Recovery from minor knee injury while maintaining energy for light training sessions",
-      "restrictions": "No dairy due to lactose intolerance"
+      "height": "183 cm",
+      "weight": "82 kg",
+      "goal": "High-performance 1-day meal plan supporting evening training with muscle recovery and endurance",
+      "restrictions": "Gluten intolerance"
     },
     "solution_criteria": [
-      "Meal plan includes 4-5 eating occasions with modified timing suitable for light training during recovery",
-      "Incorporates anti-inflammatory foods (fatty fish, berries, leafy greens, turmeric) throughout the day",
-      "Avoids dairy products while maintaining adequate protein and calorie intake for the athlete's weight",
-      "Compact format with clear meal descriptions that can be executed in one day"
+      "Meal plan covers all three meals plus snacks appropriate for a soccer athlete",
+      "All meals and snacks are gluten-free",
+      "Highest caloric intake is allocated to pre/post-evening training meals",
+      "Plan includes protein-rich foods supporting muscle recovery and carbohydrates for endurance"
     ],
     "task_description": "Write a compact, coincise 1 day meal plan for a single soccer athlete",
-    "scenario": "Testing with a soccer player recovering from a minor injury, requiring modified meal timing and anti-inflammatory food choices while maintaining energy for light training"
+    "scenario": "Testing with a professional adult soccer player who has a gluten intolerance, needs high caloric intake for evening training, and requires meals that support muscle recovery and endurance"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "72",
+      "goal": "sustained energy for afternoon match with quick meal prep",
+      "restrictions": "none"
+    },
+    "solution_criteria": [
+      "Meal plan covers breakfast, lunch, pre-match snack, and post-match meal",
+      "All meals use simple, affordable ingredients requiring minimal cooking time",
+      "Includes carbohydrates and protein strategically timed around afternoon match",
+      "Compact format with clear timing and portion guidance"
+    ],
+    "task_description": "Write a compact, coincise 1 day meal plan for a single soccer athlete",
+    "scenario": "Testing with a recreational soccer player who has limited cooking time, prefers simple affordable ingredients, and has an afternoon match, prioritizing quick meal prep and sustained energy without complex recipes"
   }
 ]
